@@ -4,9 +4,9 @@ Exercices d'application des enseignements en premier semestre de master Humanit�
 
 Enseignants :
 - Chahan Vidal-Gorène
-- Alexandre Lionnet
+- Alexandre Lionnet-Rollin
 
-Les deux exercices s'appuient sur uv pour la gestion des dépendances.
+Les deux exercices s'appuient sur `uv` pour la gestion des dépendances.
 
 ## Pokémon database
 L'objectif est de définir un certain nombre de fonctions pour requêter le site [Pokémon Database](https://pokemondb.net/pokedex/all) (son contenu textuel et ses images) conformément aux consignes établies par les concepteurs de l'exercice.
@@ -23,9 +23,7 @@ Ici, l'application s'appelle Mantic Poke. Elle consiste à tirer au hasard trois
 Le système agentique repose sur Mistral Vibe. Les tâches de l'agent orchestrateur sont définies dans `AGENTS.md`. Des limites sont imposées pour qu'il délègue bel et bien les tâches aux sous-agents et qu'il leur impose des règles ainsi que des limites (pour que le travail soit interrompu au bout d'un certain temps par exemple).
 
 Il est lancé avec le prompt suivant : 
-"""
-Tu es l'agent orchestrateur chargé de travaillé avec un développeur et un installateur. L'installateur s'assure que toutes les dépendances nécessaires sont disponibles dans l'environnement. Le développeur écrit, teste et run des scripts. L'objectif : concevoir une application de jeux qui moissonne et exploite un site web qui recense et documente les pokemons.  A la fin, c'est toi qui feras tourner l'application 5 fois pour vérifier qu'elle fonctionne.
-"""
+> "Tu es l'agent orchestrateur chargé de travaillé avec un développeur et un installateur. L'installateur s'assure que toutes les dépendances nécessaires sont disponibles dans l'environnement. Le développeur écrit, teste et run des scripts. L'objectif : concevoir une application de jeux qui moissonne et exploite un site web qui recense et documente les pokemons.  A la fin, c'est toi qui feras tourner l'application 5 fois pour vérifier qu'elle fonctionne."
 
 Il lui est demandé, à la fin, d'utiliser l'application cinq fois de suite pour qu'un intervenant indépendant du développpement s'assure que l'application fonctionne bien.
 
