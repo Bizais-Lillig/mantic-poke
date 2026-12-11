@@ -1,0 +1,86 @@
+{
+  "PASSE": {
+    "numero": 590,
+    "nom": "Foongus",
+    "type": "Grass/Poison",
+    "generation": 5,
+    "taille_m": 0.2,
+    "poids_kg": 1.0,
+    "image": "moisson/foongus.jpg",
+    "texte": "Foongus is a Grass/Poison type Pokémon introduced in Generation 5. It is known as the Mushroom Pokémon.\n\n\nAdditional artworkThe ranges shown on the right are for a level 100 Pokémon. Maximum values are based on a beneficial nature, 252 EVs, 31 IVs; minimum values are based on a hindering nature, 0 EVs, 0 IVs.The effectiveness of each type on Foongus.Foongus learns the following moves in Pokémon Legends: Z-A at the levels specified.Foongus is compatible with these Technical Machines in Pokémon Legends: Z-A:Foongus learns the following moves in Pokémon Scarlet & Violet at the levels specified.Foongus learns the following moves via breeding or picnics in Pokémon Scarlet & Violet. Details and compatible parents can be found on the Foongus gen 9 learnset page.Foongus is compatible with these Technical Machines in Pokémon Scarlet & Violet:",
+    "url": "https://pokemondb.net/pokedex/foongus",
+    "couleurs": [
+      [
+        251,
+        245,
+        233
+      ],
+      [
+        129,
+        114,
+        103
+      ],
+      [
+        192,
+        178,
+        165
+      ]
+    ]
+  },
+  "PRESENT": {
+    "numero": 467,
+    "nom": "Magmortar",
+    "type": "Fire",
+    "generation": 4,
+    "taille_m": 1.6,
+    "poids_kg": 68.0,
+    "image": "moisson/magmortar.jpg",
+    "texte": "Magmortar is a Fire type Pokémon introduced in Generation 4. It is known as the Blast Pokémon.\n\n\nAdditional artworkThe ranges shown on the right are for a level 100 Pokémon. Maximum values are based on a beneficial nature, 252 EVs, 31 IVs; minimum values are based on a hindering nature, 0 EVs, 0 IVs.The effectiveness of each type on Magmortar.Magmortar does not learn any level up moves in Pokémon Legends: Z-A.Magmortar cannot be taught any TM moves in Pokémon Legends: Z-A.Magmortar learns the following moves in Pokémon Scarlet & Violet at the levels specified.Magmortar does not learn any moves by breeding in Pokémon Scarlet & Violet.Magmortar is compatible with these Technical Machines in Pokémon Scarlet & Violet:",
+    "url": "https://pokemondb.net/pokedex/magmortar",
+    "couleurs": [
+      [
+        242,
+        193,
+        62
+      ],
+      [
+        122,
+        108,
+        60
+      ],
+      [
+        116,
+        49,
+        28
+      ]
+    ]
+  },
+  "FUTUR": {
+    "numero": 672,
+    "nom": "Skiddo",
+    "type": "Grass",
+    "generation": 6,
+    "taille_m": 0.9,
+    "poids_kg": 31.0,
+    "image": "moisson/skiddo.jpg",
+    "texte": "Skiddo is a Grass type Pokémon introduced in Generation 6. It is known as the Mount Pokémon.Skiddo is said to have been the first Pokémon to live alongside humans. It has become able to read the feelings of its riders through their grip on its horns.\n\n\nAdditional artworkThe ranges shown on the right are for a level 100 Pokémon. Maximum values are based on a beneficial nature, 252 EVs, 31 IVs; minimum values are based on a hindering nature, 0 EVs, 0 IVs.The effectiveness of each type on Skiddo.Skiddo learns the following moves in Pokémon Legends: Z-A at the levels specified.Skiddo is compatible with these Technical Machines in Pokémon Legends: Z-A:Skiddo learns the following moves in Pokémon Scarlet & Violet at the levels specified.Skiddo learns the following moves via breeding or picnics in Pokémon Scarlet & Violet. Details and compatible parents can be found on the Skiddo gen 9 learnset page.Skiddo is compatible with these Technical Machines in Pokémon Scarlet & Violet:",
+    "url": "https://pokemondb.net/pokedex/skiddo",
+    "couleurs": [
+      [
+        113,
+        101,
+        93
+      ],
+      [
+        0,
+        118,
+        70
+      ],
+      [
+        61,
+        51,
+        55
+      ]
+    ]
+  }
+}

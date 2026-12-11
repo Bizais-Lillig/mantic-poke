@@ -1,0 +1,14 @@
+agent_type = "subagent"
+description = '''
+Écrit ou corrige le code en Python pour scrapper des éléments sur un site web qui liste des Pokemons, les utiliser dans un jeu et inscrire cette chaîne de traitement dans une application Streamlit. À lancer pour chaque tâche : scrapper le web, tirer et décrire des cartes, concevoir une application, corriger un symptôme, appliquer une décision de l'utilisateur.
+'''
+display_name = "developpeur"
+enabled_tools = ["read_file", "write_file", "edit", "bash", "skill"]
+enabled_skills = ["scrapper", "application"]
+system_prompt_id = "developpeur" 
+
+
+[tools.bash]
+allowlist = ["uv run python scripts/*", "ls", "cd"]
+
+

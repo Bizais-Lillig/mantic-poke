@@ -1,0 +1,86 @@
+{
+  "PASSE": {
+    "numero": 133,
+    "nom": "Eevee",
+    "type": "Normal",
+    "generation": 1,
+    "taille_m": 0.3,
+    "poids_kg": 6.5,
+    "image": "moisson/eevee.jpg",
+    "texte": "Eevee is a Normal type Pokémon introduced in Generation 1. It is known as the Evolution Pokémon.Eevee has a Gigantamax form available in Pokémon Sword/Shield, with an exclusive G-Max move, G-Max Cuddle.\n\n\nAdditional artworkThe ranges shown on the right are for a level 100 Pokémon. Maximum values are based on a beneficial nature, 252 EVs, 31 IVs; minimum values are based on a hindering nature, 0 EVs, 0 IVs.The effectiveness of each type on Eevee.\n\n\nAdditional artworkThe ranges shown on the right are for a level 100 Pokémon. Maximum values are based on a beneficial nature, 252 EVs, 31 IVs; minimum values are based on a hindering nature, 0 EVs, 0 IVs.The effectiveness of each type on Eevee.Eevee learns the following moves in Pokémon Legends: Z-A at the levels specified.Eevee is compatible with these Technical Machines in Pokémon Legends: Z-A:Eevee learns the following moves in Pokémon Scarlet & Violet at the levels specified.Eevee learns the following moves via breeding or picnics in Pokémon Scarlet & Violet. Details and compatible parents can be found on the Eevee gen 9 learnset page.Eevee is compatible with these Technical Machines in Pokémon Scarlet & Violet:",
+    "url": "https://pokemondb.net/pokedex/eevee",
+    "couleurs": [
+      [
+        208,
+        191,
+        158
+      ],
+      [
+        154,
+        115,
+        79
+      ],
+      [
+        23,
+        16,
+        10
+      ]
+    ]
+  },
+  "PRESENT": {
+    "numero": 131,
+    "nom": "Lapras",
+    "type": "Water/Ice",
+    "generation": 1,
+    "taille_m": 2.5,
+    "poids_kg": 220.0,
+    "image": "moisson/lapras.jpg",
+    "texte": "Lapras is a Water/Ice type Pokémon introduced in Generation 1. It is known as the Transport Pokémon.Lapras has a Gigantamax form available in Pokémon Sword/Shield, with an exclusive G-Max move, G-Max Resonance.\n\n\nAdditional artworkThe ranges shown on the right are for a level 100 Pokémon. Maximum values are based on a beneficial nature, 252 EVs, 31 IVs; minimum values are based on a hindering nature, 0 EVs, 0 IVs.The effectiveness of each type on Lapras.Lapras does not learn any level up moves in Pokémon Legends: Z-A.Lapras cannot be taught any TM moves in Pokémon Legends: Z-A.Lapras learns the following moves in Pokémon Scarlet & Violet at the levels specified.Lapras learns the following moves via breeding or picnics in Pokémon Scarlet & Violet. Details and compatible parents can be found on the Lapras gen 9 learnset page.Lapras is compatible with these Technical Machines in Pokémon Scarlet & Violet:",
+    "url": "https://pokemondb.net/pokedex/lapras",
+    "couleurs": [
+      [
+        92,
+        176,
+        222
+      ],
+      [
+        168,
+        167,
+        173
+      ],
+      [
+        132,
+        133,
+        138
+      ]
+    ]
+  },
+  "FUTUR": {
+    "numero": 781,
+    "nom": "Dhelmise",
+    "type": "Ghost/Grass",
+    "generation": 7,
+    "taille_m": 3.9,
+    "poids_kg": 210.0,
+    "image": "moisson/dhelmise.jpg",
+    "texte": "Dhelmise is a Ghost/Grass type Pokémon introduced in Generation 7. It is known as the Sea Creeper Pokémon.\n\n\nAdditional artworkThe ranges shown on the right are for a level 100 Pokémon. Maximum values are based on a beneficial nature, 252 EVs, 31 IVs; minimum values are based on a hindering nature, 0 EVs, 0 IVs.The effectiveness of each type on Dhelmise.Dhelmise does not learn any level up moves in Pokémon Legends: Z-A.Dhelmise cannot be taught any TM moves in Pokémon Legends: Z-A.Dhelmise learns the following moves in Pokémon Sword & Shield at the levels specified.Dhelmise does not learn any moves by breeding in Pokémon Sword & Shield.Dhelmise can be taught these attacks in Pokémon Sword & Shield from move tutors (details):Dhelmise is compatible with these Technical Machines in Pokémon Sword & Shield:Dhelmise is compatible with these Technical Records in Pokémon Sword & Shield:",
+    "url": "https://pokemondb.net/pokedex/dhelmise",
+    "couleurs": [
+      [
+        36,
+        78,
+        92
+      ],
+      [
+        56,
+        135,
+        144
+      ],
+      [
+        120,
+        87,
+        60
+      ]
+    ]
+  }
+}

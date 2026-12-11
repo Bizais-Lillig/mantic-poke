@@ -1,0 +1,12 @@
+agent_type = "subagent"
+description = '''
+Crée, répare ou vérifie l'environnement Python (uv) du projet. Seul agent autorisé à installer. À appeler pour un nouveau projet ou une ModuleNotFoundError.
+'''
+display_name = "installateur"
+enabled_tools = ["bash"]
+system_prompt_id = "installateur" 
+
+[tools.bash]
+allowlist = ["uv init", "uv add", "uv sync", "uv tree", "cd", "ls"]
+
+
