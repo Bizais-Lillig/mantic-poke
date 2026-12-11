@@ -56,3 +56,9 @@ Les fichiers `.toml` des skills ont été rédigés sur la base de l'ensemble du
 Les tâches n'étaient pas compliquées à réaliser. Le système a mis presque une heure (en comprenant les interactions avec l'utilisateur pour des autorisations de commandes). L'orchestrateur affiche l'utilisation de 55 000 tokens.
 
 Après confirmation que l'application fonctionne bien, Mistral Vibe a été chargé de la rédaction du `README.md" pour documenter la chaîne de traitement et l'application.
+
+### Remarques
+Ceci constitue une base qui nécessiterait quelques améliorations :
+- correction du texte d'accueil ("trois cartes, un destin")
+- un message pour signaler que tout se passe bien malgré le temps qui passe pour le tirage après pression du premier bouton
+- un descriptif de la carte travaillé sur la base d'orientations plus claires : le contenu n'est pas très intelligible, la forme stylistique est sèche, et les couleurs sont représentées par des arrays.
